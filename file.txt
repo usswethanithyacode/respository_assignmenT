@@ -1,0 +1,23 @@
+//  class hello {
+//       public static void main(String args[])
+//     {
+//         int c = 2010;
+//         String c1 = "harshswee";
+//         System.out.print(c);
+//         System.out.print(c1);  
+//     }
+ 
+    
+//  }
+class hello {
+  public static void main(String[] args) 
+    {
+      int num1= 3;
+      int num2= 5;
+      int result=num1+num2;
+      System.out.println(result);
+
+    }
+  }
+  
+  
